@@ -2,7 +2,7 @@
 
 An Android launcher with everything on the home screen: every app, widgets, folders, its own pull-down notification shade, and an island round the camera for music, calls, timers and messages. Android 10 and up. No libraries, no internet permission.
 
-**Get the APK:** `perigee.apk` on the [`builds`](../../tree/builds) branch, rebuilt on every push.
+**Get the APK:** `perigee.apk` on the [`builds`](../../tree/builds) branch, rebuilt on every push. Builds are signed with a throwaway key unless the repo has the secrets `KEYSTORE_BASE64` and `KEYSTORE_PASSWORD`; without them, uninstall before installing a newer one.
 
 **Use it**
 - Swipe down anywhere for the shade, up for search.

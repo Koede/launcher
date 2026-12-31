@@ -30,6 +30,7 @@ jobs:
           chmod +x gradlew
           ./gradlew --no-daemon :app:assembleRelease :app:assembleDebug :demo:assembleDebug 2>&1 | tee out/build.txt
           cp app/build/outputs/apk/release/app-release.apk out/perigee.apk
+          mkdir -p out/tools && cp "$(ls -d $ANDROID_HOME/build-tools/3[56]* | sort -V | tail -1)/lib/apksigner.jar" out/tools/
       - name: Allow the emulator to use the CPU directly
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
