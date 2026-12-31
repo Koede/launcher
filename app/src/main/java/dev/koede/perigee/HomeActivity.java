@@ -128,7 +128,7 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
         strip.left = geo.left;
         strip.right = geo.right;
         strip.middle = geo.pillTop + geo.pillHeight / 2;
-        strip.islandHalf = dp(Prefs.islandWidth(this)) / 2;
+        strip.leftOf = strip.rightOf = Prefs.island(this) ? dp(Prefs.islandWidth(this)) / 2 : dp(20);
         behind.addView(strip, new FrameLayout.LayoutParams(-1, top, Gravity.TOP));
         dots = new Dots(this);
         workspace = new Workspace(this, p -> dots.at(p, workspace == null ? 1 : workspace.getChildCount()));
@@ -229,6 +229,8 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
     boolean busy() {
         return menu != null || folder != null || picker != null || resize != null || shade.open() || search.open() || island != null && island.state() == IslandView.OPEN;
     }
+
+    String why() { return (menu != null ? "menu " : "") + (folder != null ? "folder " : "") + (picker != null ? "picker " : "") + (resize != null ? "resize " : "") + (shade.open() ? "shade " : "") + (search.open() ? "search " : "") + (islandOpen() ? "island" : ""); }
 
     boolean islandOpen() { return island != null && island.state() == IslandView.OPEN; }
 
@@ -688,7 +690,12 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
     // ---- island and shade ----
 
     @Override public void openShade() { shade.open(true); }
-    @Override public void room(int w, int h) { }
+    @Override public void room(int w, int h) {
+        if (strip == null || island == null) return;
+        strip.leftOf = island.reach(false);
+        strip.rightOf = island.reach(true);
+        strip.invalidate();
+    }
     @Override public void shadeMoved(float p) {
         if (behind == null) return;
         veil(p);

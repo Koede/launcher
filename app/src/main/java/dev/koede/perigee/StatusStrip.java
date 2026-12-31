@@ -27,7 +27,7 @@ final class StatusStrip extends Tiles.Live {
     private String time = "";
     private boolean wifi, cell;
     private final List<Drawable> small = new ArrayList<>();
-    int left, right, middle, islandHalf;
+    int left, right, middle, leftOf, rightOf;
 
     StatusStrip(HomeActivity a) {
         super(a);
@@ -65,7 +65,7 @@ final class StatusStrip extends Tiles.Live {
         k.drawText(time, x, base, p);
         x += p.measureText(time) + Ui.dp(c, 8);
         int s = Ui.dp(c, 16);
-        float stop = getWidth() / 2f - islandHalf - Ui.dp(c, 6);
+        float stop = getWidth() / 2f - leftOf - Ui.dp(c, 6), start = getWidth() / 2f + rightOf + Ui.dp(c, 6);
         for (Drawable d : small) {
             if (x + s > stop) break;
             d.setBounds((int) x, (int) (y - s / 2f), (int) x + s, (int) (y + s / 2f));
@@ -88,8 +88,10 @@ final class StatusStrip extends Tiles.Live {
         p.setTextSize(Ui.dp(c, 13));
         String t = b + "%";
         float tx = r.left - Ui.dp(c, 5);
+        if (tx - p.measureText(t) < start) return;
         k.drawText(t, tx, y - (p.ascent() + p.descent()) / 2, p);
         tx -= p.measureText(t) + Ui.dp(c, 9);
+        if (tx - Ui.dp(c, 20) < start) return;
         if (wifi) {
             float cy = y + Ui.dp(c, 5.5f), u = Ui.dp(c, 4);
             float cx = tx - 2.6f * u;

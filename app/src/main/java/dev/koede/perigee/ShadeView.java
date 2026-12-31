@@ -104,9 +104,12 @@ final class ShadeView extends FrameLayout {
 
         LinearLayout head = new LinearLayout(c);
         head.setGravity(Gravity.BOTTOM);
+        head.setBaselineAligned(false);
         time = Ui.label(c, "", 52, Ui.text(c));
         time.setTypeface(Ui.display(c));
         time.setFontFeatureSettings("tnum");
+        time.setIncludeFontPadding(true);
+        time.setFallbackLineSpacing(true);
         head.addView(time);
         date = Ui.label(c, "", 15, Ui.dim(c));
         date.setPadding(dp(12), 0, 0, dp(10));

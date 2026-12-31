@@ -113,6 +113,7 @@ public class OverlayService extends AccessibilityService implements IslandView.H
     }
 
     @Override public void openShade() {
+        Ui.log("overlay shade");
         if (shade != null) return;
         shade = new ShadeView(this, this);
         Geometry g = Geometry.of(this);

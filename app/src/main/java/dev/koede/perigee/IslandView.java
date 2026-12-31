@@ -94,6 +94,12 @@ final class IslandView extends FrameLayout {
     int state() { return state; }
     int pillHeight() { return pillH; }
 
+    /** How far the resting pill stretches from the middle, so the status text can keep clear of it. */
+    int reach(boolean right) {
+        int half = (state == COMPACT ? idleW() + dp(84) : idleW()) / 2;
+        return right && state == COMPACT && second != null ? half + dp(6) + pillH : half;
+    }
+
     boolean hit(float x, float y) {
         int slack = dp(6);
         return x >= pill.getLeft() - slack && x <= pill.getRight() + slack && y <= pill.getBottom() + slack;
@@ -163,6 +169,7 @@ final class IslandView extends FrameLayout {
         }
         if (twin != (bubble.getVisibility() == VISIBLE)) {
             bubble.setVisibility(twin ? VISIBLE : GONE);
+            if (layer != null) host.room(layer.getLayoutParams().width + 2 * (pillH + dp(16)), pillH + dp(12));
             if (twin) {
                 bubble.setScaleX(.3f);
                 bubble.setScaleY(.3f);
@@ -412,6 +419,7 @@ final class IslandView extends FrameLayout {
     }
 
     private void flung(float dx, float dy) {
+        Ui.log("island swipe " + dx + "," + dy + " state=" + state);
         if (Math.abs(dx) > Math.abs(dy)) {
             if (state == PEEK) { removeCallbacks(endPeek); endPeek.run(); }
             else if (second != null) swap();
@@ -419,8 +427,7 @@ final class IslandView extends FrameLayout {
         } else if (dy < 0) {
             if (state == OPEN) collapse();
             else if (state == PEEK) { removeCallbacks(endPeek); endPeek.run(); }
-        } else if (state == COMPACT) { open = true; update(); }
-        else if (state != OPEN) host.openShade();
+        } else if (state != OPEN) host.openShade();
     }
 
     private final class Pill extends FrameLayout {
@@ -450,6 +457,7 @@ final class IslandView extends FrameLayout {
             if (e.getActionMasked() == MotionEvent.ACTION_DOWN) { x0 = e.getRawX(); y0 = e.getRawY(); moved = false; }
             float dx = e.getRawX() - x0, dy = e.getRawY() - y0;
             if (!moved && e.getActionMasked() == MotionEvent.ACTION_MOVE && Math.hypot(dx, dy) > slop * 2.2) { moved = true; flung(dx, dy); }
+            if (e.getActionMasked() == MotionEvent.ACTION_CANCEL) Ui.log("island touch taken away");
             if (!moved) taps.onTouchEvent(e);
             return true;
         }

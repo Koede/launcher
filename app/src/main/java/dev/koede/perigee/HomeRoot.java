@@ -54,6 +54,7 @@ final class HomeRoot extends FrameLayout {
             mode = DRAG;
             return true;
         }
+        Ui.log("drag " + (int) dx + "," + (int) dy + " busy=" + a.why() + " child=" + childOwns + " island=" + onIsland);
         if (a.busy() || childOwns) { mode = DEAD; return false; }
         // sideways and upward swipes on the island belong to the island
         if (onIsland && dy < Math.abs(dx)) { mode = DEAD; return false; }
@@ -62,7 +63,7 @@ final class HomeRoot extends FrameLayout {
             mode = PAGE;
             lastX = e.getX();
         } else {
-            if (scrolls(this, x0, y0, false, dy > 0 ? -1 : 1)) { mode = DEAD; return false; }
+            if (scrolls(this, x0, y0, false, dy > 0 ? -1 : 1)) { Ui.log("something scrolls here"); mode = DEAD; return false; }
             mode = dy > 0 ? PULL : SEARCH;
             Ui.log(mode == PULL ? "pull shade" : "pull search");
             y0 = e.getY();
@@ -106,6 +107,7 @@ final class HomeRoot extends FrameLayout {
             if (mode == SEARCH) a.search.drag(y0 - e.getY());
             if (mode == DRAG) a.drag.move(e.getX(), e.getY());
         } else if (act == MotionEvent.ACTION_UP || act == MotionEvent.ACTION_CANCEL) {
+            Ui.log("release " + mode + " act=" + act);
             vt.computeCurrentVelocity(1000);
             float vx = vt.getXVelocity(), vy = vt.getYVelocity();
             if (mode == PAGE) a.workspace.fling(vx);
