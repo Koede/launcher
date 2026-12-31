@@ -48,7 +48,7 @@ final class Workspace extends ViewGroup {
 
     void fling(float vx) {
         float at = x.value / Math.max(1, getWidth());
-        int to = Math.abs(vx) > Ui.dp(getContext(), 260) ? vx < 0 ? (int) Math.ceil(at) : (int) Math.floor(at) : Math.round(at);
+        int to = Math.abs(vx) > Ui.dp(getContext(), 260) ? vx < 0 ? (int) Math.floor(at) + 1 : (int) Math.ceil(at) - 1 : Math.round(at);
         go(to, -vx);
     }
 
@@ -72,6 +72,7 @@ final class Workspace extends ViewGroup {
             View v = getChildAt(n);
             v.layout(n * (r - l), 0, (n + 1) * (r - l), b - t);
         }
-        if (!x.running()) shift(x.value = x.target = current() * (r - l));
+        // only when the size changes: widgets ask for a layout in the middle of a swipe, and must not undo it
+        if (c) x.set(current() * (r - l));
     }
 }
