@@ -1,0 +1,130 @@
+D/Perigee ( 2941): drag 0,56 busy= child=false island=false
+D/Perigee ( 2941): pull shade
+D/Perigee ( 2941): release 2 v=0,0
+D/AndroidRuntime( 4093): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 4093): Using default boot image
+I/AndroidRuntime( 4093): Leaving lock profiling enabled
+D/AndroidRuntime( 4093): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4093): Shutting down VM
+D/Perigee ( 2941): drag 0,-29 busy= child=false island=false
+D/Perigee ( 2941): pull search
+D/Perigee ( 2941): release 3 v=0,0
+D/Perigee ( 2941): search close
+D/Perigee ( 2941): drag 0,53 busy= child=false island=false
+D/Perigee ( 2941): pull shade
+D/Perigee ( 2941): release 2 v=0,0
+D/Perigee ( 2941): drag 0,103 busy= child=false island=true
+D/Perigee ( 2941): pull shade
+D/Perigee ( 2941): release 2 v=0,0
+D/Perigee ( 2941): island swipe 0.0,56.100586 state=1
+D/Perigee ( 2941): overlay shade
+D/Perigee ( 2941): island touch taken away
+D/Perigee ( 2941): overlay shade
+D/Perigee ( 2941): drag 0,-45 busy= child=false island=false
+D/Perigee ( 2941): pull search
+D/Perigee ( 2941): release 3 v=0,0
+D/Perigee ( 2941): search open
+D/AndroidRuntime( 4650): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 4650): Using default boot image
+I/AndroidRuntime( 4650): Leaving lock profiling enabled
+D/AndroidRuntime( 4650): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4650): Shutting down VM
+D/Perigee ( 2941): search close
+D/AndroidRuntime( 4730): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 4730): Using default boot image
+I/AndroidRuntime( 4730): Leaving lock profiling enabled
+D/AndroidRuntime( 4730): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4730): Shutting down VM
+D/Perigee ( 2941): release 4 v=0,0
+D/AndroidRuntime( 4858): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 4858): Using default boot image
+I/AndroidRuntime( 4858): Leaving lock profiling enabled
+D/AndroidRuntime( 4858): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 4858): Shutting down VM
+D/Perigee ( 2941): release 4 v=0,0
+D/Perigee ( 2941): drag -108,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -189,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -184,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -67,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -103,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -144,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/AndroidRuntime( 5011): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5011): Using default boot image
+I/AndroidRuntime( 5011): Leaving lock profiling enabled
+D/AndroidRuntime( 5011): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5011): Shutting down VM
+D/Perigee ( 2941): drag -117,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=-4500,0
+D/Perigee ( 2941): drag -157,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -562,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -27,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -74,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -342,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/AndroidRuntime( 5079): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5079): Using default boot image
+I/AndroidRuntime( 5079): Leaving lock profiling enabled
+D/AndroidRuntime( 5079): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5079): Shutting down VM
+D/AndroidRuntime( 5107): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5107): Using default boot image
+I/AndroidRuntime( 5107): Leaving lock profiling enabled
+D/AndroidRuntime( 5107): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5107): Shutting down VM
+D/Perigee ( 2941): drag -96,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -319,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -121,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -274,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -103,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/Perigee ( 2941): drag -319,0 busy= child=false island=false
+D/Perigee ( 2941): release 1 v=0,0
+D/AndroidRuntime( 5171): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5171): Using default boot image
+I/AndroidRuntime( 5171): Leaving lock profiling enabled
+D/AndroidRuntime( 5171): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5171): Shutting down VM
+D/Perigee ( 2941): drag 0,-72 busy=picker  child=false island=false
+D/AndroidRuntime( 5198): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5198): Using default boot image
+I/AndroidRuntime( 5198): Leaving lock profiling enabled
+D/AndroidRuntime( 5198): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5198): Shutting down VM
+D/AndroidRuntime( 5223): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5223): Using default boot image
+I/AndroidRuntime( 5223): Leaving lock profiling enabled
+D/AndroidRuntime( 5223): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5223): Shutting down VM
+D/AndroidRuntime( 5254): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5254): Using default boot image
+I/AndroidRuntime( 5254): Leaving lock profiling enabled
+D/AndroidRuntime( 5254): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5254): Shutting down VM
+D/AndroidRuntime( 5329): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5329): Using default boot image
+I/AndroidRuntime( 5329): Leaving lock profiling enabled
+D/AndroidRuntime( 5329): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5329): Shutting down VM
+D/Perigee ( 5390): drag -67,0 busy= child=false island=false
+D/Perigee ( 5390): release 1 v=0,0
+D/AndroidRuntime( 5444): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5444): Using default boot image
+I/AndroidRuntime( 5444): Leaving lock profiling enabled
+D/AndroidRuntime( 5444): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5444): Shutting down VM
+D/Perigee ( 5390): drag 101,0 busy= child=false island=false
+D/Perigee ( 5390): release 1 v=0,0

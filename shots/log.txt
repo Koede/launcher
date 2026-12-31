@@ -1,0 +1,600 @@
+W/InputManager-JNI(  555): Input channel object '64045e8 Perigee island (client)' was disposed without first being removed with the input manager!
+I/ActivityTaskManager(  555): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=dev.koede.perigee/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+D/WindowManagerShell(  903): onActivityRestartAttempt: ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity}
+D/CoreBackPreview(  555): Window{f83b68a u0 Perigee island}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a938f71, mPriority=0, mIsAnimationCallback=false}
+D/CoreBackPreview(  555): Window{f83b68a u0 Perigee island}: Setting back callback null
+W/InputManager-JNI(  555): Input channel object 'f83b68a Perigee island (client)' was disposed without first being removed with the input manager!
+I/ActivityManager(  555): Force stopping dev.koede.perigee appid=10209 user=0: from pid 5384
+I/ActivityManager(  555): Killing 2941:dev.koede.perigee/u0a209 (adj 0): stop dev.koede.perigee due to from pid 5384
+W/ActivityTaskManager(  555): Force removing ActivityRecord{e76f8a5 u0 dev.koede.perigee/.SettingsActivity t9 f}}: app died, no saved state
+W/InputManager-JNI(  555): Input channel object '4ee550c dev.koede.perigee/dev.koede.perigee.SettingsActivity (client)' was disposed without first being removed with the input manager!
+V/NotificationManagerService$NotificationListeners(  555): 0 notification listener connection lost: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+W/NotificationManagerService$NotificationListeners(  555): 0 notification listener binding died: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+W/UsageStatsService(  555): Unexpected activity event reported! (dev.koede.perigee/dev.koede.perigee.SettingsActivity event : 23 instanceId : 195752191)
+W/ActivityTaskManager(  555): Force removing ActivityRecord{6267c9b u0 dev.koede.perigee/.HomeActivity t8 f}}: app died, no saved state
+V/WindowManagerShell(  903): Transition requested (#38): android.os.BinderProxy@d1eb9b7 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=dev.koede.perigee/.HomeActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity} numActivities=0 lastActiveTime=240651 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d350524} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 38 }
+I/ActivityTaskManager(  555): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=dev.koede.perigee/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+I/AppsFilter(  555): interaction: PackageSetting{ae866e8 dev.koede.demo/10210} -> PackageSetting{a85e119 dev.koede.perigee/10209} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} -> PackageSetting{a85e119 dev.koede.perigee/10209} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{ae866e8 dev.koede.demo/10210} -> PackageSetting{a85e119 dev.koede.perigee/10209} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} -> PackageSetting{a85e119 dev.koede.perigee/10209} BLOCKED
+I/AppWidgetServiceImpl(  555): Updating package stopped masked state for uid 10209 package dev.koede.perigee isStopped false
+I/AppWidgetServiceImpl(  555): Updating package stopped masked state for uid 10209 package dev.koede.perigee isStopped false
+D/CarrierSvcBindHelper( 1020): onHandleForceStop: [dev.koede.perigee]
+I/TopTaskTracker( 1173): onTaskMovedToFront: (moved taskInfo to front) taskId=11, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=dev.koede.perigee/.HomeActivity }
+W/ActivityManager(  555): ProcessRecord{f755773 0:dev.koede.perigee/u0a209} is attached to a previous process 2941
+W/ActivityManager(  555): ProcessRecord{f755773 0:dev.koede.perigee/u0a209} is attached to a previous process 2941
+V/NotificationManagerService$NotificationListeners(  555): enabling notification listener for 0: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+I/WindowManager(  555): WIN DEATH: Window{e1800bb u0 dev.koede.perigee/dev.koede.perigee.HomeActivity}
+W/InputManager-JNI(  555): Input channel object 'e1800bb dev.koede.perigee/dev.koede.perigee.HomeActivity (client)' was disposed without first being removed with the input manager!
+E/NotificationManagerService$NotificationListeners(  555): notification listener ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService} could not be unbound
+V/NotificationManagerService$NotificationListeners(  555): binding: Intent { act=android.service.notification.NotificationListenerService cmp=dev.koede.perigee/.NotifService (has extras) }
+I/ImeTracker(  555): dev.koede.perigee:7099895e: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+I/ImeTracker(  555): dev.koede.perigee:7099895e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+V/ActivityManager(  555): Got obituary of 2941:dev.koede.perigee
+I/ActivityManager(  555): Start proc 5390:dev.koede.perigee/u0a209 for top-activity {dev.koede.perigee/dev.koede.perigee.HomeActivity}
+W/ziparchive( 5390): Unable to open '/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.dm': No such file or directory
+W/ziparchive( 5390): Unable to open '/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.dm': No such file or directory
+D/nativeloader( 5390): Configuring clns-7 for other apk /data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/dev.koede.perigee
+I/ActivityTaskManager(  555): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=dev.koede.perigee/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+D/WindowManagerShell(  903): onActivityRestartAttempt: ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity}
+V/NotificationManagerService$NotificationListeners(  555): 0 notification listener service connected: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6f213ac com.android.cts.priv.ctsshim/10184} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a18f875 com.android.internal.display.cutout.emulation.corner/10001} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{7d3a00a com.android.internal.display.cutout.emulation.double/10081} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{19a607b com.google.android.onetimeinitializer/10128} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{242be98 com.google.android.ext.shared/10117} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e0da6f1 com.android.virtualmachine.res/10194} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{413b2d6 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{4648957 com.android.carrierconfig.auto_generated_rro_vendor__/10087} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f12c44 com.google.android.server.deviceconfig.resources/10202} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2c4c12d com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6702662 com.android.systemui.emulation.pixel_4_xl/10065} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b3e63f3 com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cf6c8b0 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e594329 com.android.simappdialog.auto_generated_rro_product__/10010} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{92e46ae com.android.htmlviewer/10116} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d72ec12 com.google.android.health.connect.backuprestore/10187} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{5c82fe3 com.android.systemui.auto_generated_rro_product__/10041} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{165bde0 com.google.android.soundpicker/10163} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{36c4899 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{28fb75e com.google.android.configupdater/10135} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1c3e73f com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a98d80c com.android.internal.emulation.pixel_6_pro/10064} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a2fd555 com.android.internal.emulation.pixel_7_pro/10071} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e1beb6a com.android.internal.emulation.pixel_8_pro/10050} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{199b85b com.android.internal.emulation.pixel_9_pro/10012} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{60168f8 com.android.internal.emulation.pixel_3a/10024} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{46571d1 com.android.internal.emulation.pixel_4a/10042} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{855436 com.android.internal.emulation.pixel_6a/10077} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{317f37 com.android.internal.emulation.pixel_7a/10074} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{5601ca4 com.android.internal.emulation.pixel_8a/10007} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d7e5a0d com.google.android.overlay.googlewebview/10047} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{14a7dc2 com.google.android.hotspot2.osulogin/10204} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{514d7d3 com.android.simappdialog/10120} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3d45f10 com.android.internal.display.cutout.emulation.hole/10053} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cc38a09 com.android.internal.display.cutout.emulation.tall/10005} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f46b40e com.android.internal.systemui.navbar.threebutton/10061} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ccb1e2f com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d085c3c com.android.systemui.auto_generated_rro_vendor__/10088} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b11bdc5 com.android.internal.systemui.navbar.twobutton/10003} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{667be33 com.google.android.as/10137} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{af56e4b com.android.compos.payload/10196} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b1d0028 com.android.systemui.emulation.pixel_3/10029} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8557141 com.android.systemui.emulation.pixel_4/10031} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e2936e6 com.android.systemui.emulation.pixel_5/10068} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{22aa427 com.android.systemui.emulation.pixel_6/10039} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{755f6d4 com.android.systemui.emulation.pixel_7/10032} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cc6e07d com.android.systemui.emulation.pixel_8/10052} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6c1db72 com.android.systemui.emulation.pixel_9/10034} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d935bc3 com.android.printspooler/10127} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{985ac40 com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1e60779 com.android.dreams.basic/10114} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{5ce3cbe com.google.android.networkstack.tethering.emulator/10049} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{845f11f com.android.providers.settings.auto_generated_rro_product__/10079} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2394c6c com.google.android.as.oss/10131} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f36a235 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{9ad66ca com.android.internal.emulation.pixel_9_pro_fold/10058} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e62803b com.android.internal.emulation.pixel_3/10018} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ba4c358 com.android.internal.emulation.pixel_4/10055} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6bc2cb1 com.android.internal.emulation.pixel_5/10060} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{5a32596 com.android.internal.emulation.pixel_6/10037} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3eee517 com.android.internal.emulation.pixel_7/10015} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d4ebd04 com.android.internal.emulation.pixel_8/10030} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d35e2ed com.android.internal.emulation.pixel_9/10073} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b640522 com.google.android.captiveportallogin/10119} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d72bbb3 android.auto_generated_characteristics_rro/10056} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e7ca570 com.google.android.appsearch.apk/10192} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a1ac0e9 com.android.musicfx/10094} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{161516e com.google.android.markup/10150} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{653600f com.google.android.webview/10151} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{73ce93c com.google.android.rkpdapp/10193} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{35ea89c com.android.server.telecom.auto_generated_rro_product__/10038} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b5582a5 com.android.phone.auto_generated_characteristics_rro/10016} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1d5167a com.google.android.overlay.googleconfig/10083} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{efee2b com.android.bips.auto_generated_rro_product__/10045} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{fbb288 com.google.android.apps.customization.pixel/10149} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8c0a421 com.google.android.tag/10099} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e8e2046 com.google.android.overlay.permissioncontroller/10059} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{243a4ee com.google.android.partnersetup/10134} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c7d4207 com.google.android.apps.wallpaper.nexus/10161} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3dd6f34 com.android.theme.font.notoserifsource/10044} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{362615d com.google.android.safetycenter.resources/10197} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{57bfad2 com.android.internal.display.cutout.emulation.waterfall/10025} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ca1f7a3 com.android.internal.systemui.navbar.transparent/10066} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{57c4aa0 com.google.android.connectivity.resources/10189} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c68b659 com.android.providers.contacts.auto_generated_rro_product__/10008} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1faf21e com.google.android.feedback/10173} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ed26aff com.google.android.printservice.recommendation/10121} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c6b70cc com.android.systemui.emulation.pixel_3a_xl/10082} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{fe55f15 com.android.systemui.emulation.pixel_6_pro/10040} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6e0122a com.android.systemui.emulation.pixel_7_pro/10070} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{96cb81b com.android.systemui.emulation.pixel_8_pro/10075} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{344cdb8 com.android.systemui.emulation.pixel_9_pro/10022} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f49d791 com.android.carrierconfig.auto_generated_rro_product__/10006} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d4526f6 com.android.devicediagnostics.auto_generated_rro_product__/10062} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{94baf7 com.android.providers.partnerbookmarks/10113} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2550d64 com.android.wallpaper.livepicker/10097} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{7a35bcd com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{414bc82 com.android.phone.auto_generated_rro_vendor__/10090} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cd00f93 com.android.imsserviceentitlement/10138} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8079bd0 com.android.internal.emulation.pixel_9_pro_xl/10011} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{7279d07 com.google.android.healthconnect.controller/10186} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c561ece com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f6211ef com.android.internal.emulation.pixel_3_xl/10080} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c12a4fc com.android.internal.emulation.pixel_4_xl/10036} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{91d3785 com.android.internal.emulation.pixel_fold/10013} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e3959da com.android.bookmarkprovider/10111} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{67de0b com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{96314e8 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10046} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2fec701 com.android.systemui.emulation.pixel_3a/10076} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2e339a6 com.android.systemui.emulation.pixel_4a/10048} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2b44fe7 com.android.systemui.emulation.pixel_6a/10078} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ac89794 com.android.systemui.emulation.pixel_7a/10084} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{60fd23d com.android.systemui.emulation.pixel_8a/10069} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ef94a32 com.google.android.uwb.resources/10201} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c3ff533 com.android.cts.ctsshim/10185} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{96c0383 com.google.android.wifi.resources/10203} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6619900 com.google.android.wifi.dialog/10205} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a2c5539 com.android.wallpaper/10176} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{9edd77e com.google.android.apps.wallpaper/10177} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b6154df com.google.android.odad/10132} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3c7452c com.android.settings.auto_generated_rro_product__/10072} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ef40bf5 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e0bed8a com.android.companiondevicemanager.auto_generated_characteristics_rro/10054} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{305ffb com.android.internal.systemui.navbar.gestural/10023} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8f98818 com.android.bluetoothmidiservice/10115} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{4467271 com.android.storagemanager.auto_generated_rro_product__/10035} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d435856 com.android.phone.auto_generated_rro_product__/10009} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{31b00d7 com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a0b0dc4 android.auto_generated_rro_product__/10002} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e7ec4ad android.auto_generated_rro_vendor__/10089} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6f213ac com.android.cts.priv.ctsshim/10184} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a18f875 com.android.internal.display.cutout.emulation.corner/10001} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{7d3a00a com.android.internal.display.cutout.emulation.double/10081} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{19a607b com.google.android.onetimeinitializer/10128} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{242be98 com.google.android.ext.shared/10117} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e0da6f1 com.android.virtualmachine.res/10194} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{413b2d6 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{4648957 com.android.carrierconfig.auto_generated_rro_vendor__/10087} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f12c44 com.google.android.server.deviceconfig.resources/10202} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2c4c12d com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6702662 com.android.systemui.emulation.pixel_4_xl/10065} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b3e63f3 com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cf6c8b0 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e594329 com.android.simappdialog.auto_generated_rro_product__/10010} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{92e46ae com.android.htmlviewer/10116} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d72ec12 com.google.android.health.connect.backuprestore/10187} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{5c82fe3 com.android.systemui.auto_generated_rro_product__/10041} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{165bde0 com.google.android.soundpicker/10163} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{36c4899 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{28fb75e com.google.android.configupdater/10135} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1c3e73f com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a98d80c com.android.internal.emulation.pixel_6_pro/10064} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a2fd555 com.android.internal.emulation.pixel_7_pro/10071} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e1beb6a com.android.internal.emulation.pixel_8_pro/10050} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{199b85b com.android.internal.emulation.pixel_9_pro/10012} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{60168f8 com.android.internal.emulation.pixel_3a/10024} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{46571d1 com.android.internal.emulation.pixel_4a/10042} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{855436 com.android.internal.emulation.pixel_6a/10077} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{317f37 com.android.internal.emulation.pixel_7a/10074} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{5601ca4 com.android.internal.emulation.pixel_8a/10007} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d7e5a0d com.google.android.overlay.googlewebview/10047} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{14a7dc2 com.google.android.hotspot2.osulogin/10204} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{514d7d3 com.android.simappdialog/10120} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3d45f10 com.android.internal.display.cutout.emulation.hole/10053} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cc38a09 com.android.internal.display.cutout.emulation.tall/10005} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f46b40e com.android.internal.systemui.navbar.threebutton/10061} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ccb1e2f com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d085c3c com.android.systemui.auto_generated_rro_vendor__/10088} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b11bdc5 com.android.internal.systemui.navbar.twobutton/10003} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{667be33 com.google.android.as/10137} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{af56e4b com.android.compos.payload/10196} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b1d0028 com.android.systemui.emulation.pixel_3/10029} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8557141 com.android.systemui.emulation.pixel_4/10031} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e2936e6 com.android.systemui.emulation.pixel_5/10068} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{22aa427 com.android.systemui.emulation.pixel_6/10039} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{755f6d4 com.android.systemui.emulation.pixel_7/10032} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cc6e07d com.android.systemui.emulation.pixel_8/10052} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6c1db72 com.android.systemui.emulation.pixel_9/10034} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d935bc3 com.android.printspooler/10127} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{985ac40 com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3dd6f34 com.android.theme.font.notoserifsource/10044} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{362615d com.google.android.safetycenter.resources/10197} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{57bfad2 com.android.internal.display.cutout.emulation.waterfall/10025} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ca1f7a3 com.android.internal.systemui.navbar.transparent/10066} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{57c4aa0 com.google.android.connectivity.resources/10189} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c68b659 com.android.providers.contacts.auto_generated_rro_product__/10008} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1faf21e com.google.android.feedback/10173} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ed26aff com.google.android.printservice.recommendation/10121} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c6b70cc com.android.systemui.emulation.pixel_3a_xl/10082} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{fe55f15 com.android.systemui.emulation.pixel_6_pro/10040} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6e0122a com.android.systemui.emulation.pixel_7_pro/10070} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{96cb81b com.android.systemui.emulation.pixel_8_pro/10075} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{344cdb8 com.android.systemui.emulation.pixel_9_pro/10022} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f49d791 com.android.carrierconfig.auto_generated_rro_product__/10006} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d4526f6 com.android.devicediagnostics.auto_generated_rro_product__/10062} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{94baf7 com.android.providers.partnerbookmarks/10113} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2550d64 com.android.wallpaper.livepicker/10097} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{7a35bcd com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{414bc82 com.android.phone.auto_generated_rro_vendor__/10090} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{cd00f93 com.android.imsserviceentitlement/10138} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8079bd0 com.android.internal.emulation.pixel_9_pro_xl/10011} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{7279d07 com.google.android.healthconnect.controller/10186} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c561ece com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{f6211ef com.android.internal.emulation.pixel_3_xl/10080} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c12a4fc com.android.internal.emulation.pixel_4_xl/10036} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{91d3785 com.android.internal.emulation.pixel_fold/10013} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e3959da com.android.bookmarkprovider/10111} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{67de0b com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{96314e8 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10046} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2fec701 com.android.systemui.emulation.pixel_3a/10076} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2e339a6 com.android.systemui.emulation.pixel_4a/10048} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{2b44fe7 com.android.systemui.emulation.pixel_6a/10078} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ac89794 com.android.systemui.emulation.pixel_7a/10084} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{60fd23d com.android.systemui.emulation.pixel_8a/10069} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ef94a32 com.google.android.uwb.resources/10201} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{c3ff533 com.android.cts.ctsshim/10185} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{96c0383 com.google.android.wifi.resources/10203} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{6619900 com.google.android.wifi.dialog/10205} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a2c5539 com.android.wallpaper/10176} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{9edd77e com.google.android.apps.wallpaper/10177} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{b6154df com.google.android.odad/10132} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{3c7452c com.android.settings.auto_generated_rro_product__/10072} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{ef40bf5 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e0bed8a com.android.companiondevicemanager.auto_generated_characteristics_rro/10054} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{305ffb com.android.internal.systemui.navbar.gestural/10023} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{8f98818 com.android.bluetoothmidiservice/10115} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{4467271 com.android.storagemanager.auto_generated_rro_product__/10035} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{d435856 com.android.phone.auto_generated_rro_product__/10009} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{31b00d7 com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{a0b0dc4 android.auto_generated_rro_product__/10002} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{a85e119 dev.koede.perigee/10209} -> PackageSetting{e7ec4ad android.auto_generated_rro_vendor__/10089} BLOCKED
+D/CoreBackPreview(  555): Window{da00d08 u0 dev.koede.perigee/dev.koede.perigee.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1683ec6, mPriority=0, mIsAnimationCallback=false}
+W/ActivityTaskManager(  555): Unable to send transaction to client proc dev.koede.perigee: no app thread
+W/system_server(  555): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~WLloM4GnAMc-8IHZGBDlDQ==/dev.koede.demo-TXKqqjPj6oP7AstOmcfCtw==/base.apk' with 1 weak references
+W/ziparchive(  555): Unable to open '/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.dm': No such file or directory
+I/ActivityTaskManager(  555): Displayed dev.koede.perigee/.HomeActivity for user 0: +1s186ms
+V/WindowManager(  555): Sent Transition (#38) createdAt=12-31 20:34:39.118 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=dev.koede.perigee/.HomeActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity} numActivities=0 lastActiveTime=240651 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{796d587 Task{c664777 #8 type=home I=dev.koede.perigee/.HomeActivity}}} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 38 }
+V/WindowManager(  555):         {WCT{RemoteToken{8a8011 Task{dde601d #11 type=home I=dev.koede.perigee/.HomeActivity}}} m=OPEN f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=11)/@0xbd7e8aa sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},
+V/WindowManager(  555):         {WCT{RemoteToken{796d587 Task{c664777 #8 type=home I=dev.koede.perigee/.HomeActivity}}} m=CLOSE f=SHOW_WALLPAPER leash=Surface(name=Task=8)/@0x99763af sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1}
+W/WindowManager(  555): Exception thrown during dispatchAppVisibility Window{e1800bb u0 dev.koede.perigee/dev.koede.perigee.HomeActivity EXITING}
+I/GoogleInputMethodService( 1315): GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=dev.koede.perigee, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+W/PackageConfigPersister(  555): App-specific configuration not found for packageName: dev.koede.perigee and userId: 0
+D/Perigee ( 5390): drag -67,0 busy= child=false island=false
+D/Perigee ( 5390): release 1 v=0,0
+D/AndroidRuntime( 5444): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+I/AndroidRuntime( 5444): Using default boot image
+I/AndroidRuntime( 5444): Leaving lock profiling enabled
+D/AndroidRuntime( 5444): Calling main entry com.android.commands.uiautomator.Launcher
+D/AndroidRuntime( 5444): Shutting down VM
+V/NotificationManagerService$NotificationListeners(  555): binding: Intent { act=android.service.notification.NotificationListenerService cmp=dev.koede.perigee/.NotifService (has extras) }
+V/NotificationManagerService$NotificationListeners(  555): 0 notification listener service connected: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+D/Perigee ( 5390): drag 101,0 busy= child=false island=false
+D/Perigee ( 5390): release 1 v=0,0
+I/ActivityManager(  555): Force stopping dev.koede.perigee appid=10209 user=0: from pid 5473
+I/ActivityManager(  555): Killing 5390:dev.koede.perigee/u0a209 (adj 0): stop dev.koede.perigee due to from pid 5473
+W/ActivityTaskManager(  555): Force removing ActivityRecord{26330f4 u0 dev.koede.perigee/.HomeActivity t11 f}}: app died, no saved state
+V/NotificationManagerService$NotificationListeners(  555): 0 notification listener connection lost: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+W/NotificationManagerService$NotificationListeners(  555): 0 notification listener binding died: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+V/WindowManagerShell(  903): Transition requested (#39): android.os.BinderProxy@41b7ea7 TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=dev.koede.perigee/.HomeActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity} numActivities=0 lastActiveTime=248914 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@c75ff54} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 39 }
+I/ActivityTaskManager(  555): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=dev.koede.perigee/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+I/AppsFilter(  555): interaction: PackageSetting{ae866e8 dev.koede.demo/10210} -> PackageSetting{6ac722f dev.koede.perigee/10209} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} -> PackageSetting{6ac722f dev.koede.perigee/10209} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{ae866e8 dev.koede.demo/10210} -> PackageSetting{6ac722f dev.koede.perigee/10209} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} -> PackageSetting{6ac722f dev.koede.perigee/10209} BLOCKED
+I/TopTaskTracker( 1173): onTaskMovedToFront: (moved taskInfo to front) taskId=12, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=dev.koede.perigee/.HomeActivity }
+W/ActivityManager(  555): ProcessRecord{9aebf24 0:dev.koede.perigee/u0a209} is attached to a previous process 5390
+W/ActivityManager(  555): ProcessRecord{9aebf24 0:dev.koede.perigee/u0a209} is attached to a previous process 5390
+I/AppWidgetServiceImpl(  555): Updating package stopped masked state for uid 10209 package dev.koede.perigee isStopped false
+I/AppWidgetServiceImpl(  555): Updating package stopped masked state for uid 10209 package dev.koede.perigee isStopped false
+D/CarrierSvcBindHelper( 1020): onHandleForceStop: [dev.koede.perigee]
+V/NotificationManagerService$NotificationListeners(  555): enabling notification listener for 0: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+E/NotificationManagerService$NotificationListeners(  555): notification listener ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService} could not be unbound
+V/NotificationManagerService$NotificationListeners(  555): binding: Intent { act=android.service.notification.NotificationListenerService cmp=dev.koede.perigee/.NotifService (has extras) }
+I/WindowManager(  555): WIN DEATH: Window{da00d08 u0 dev.koede.perigee/dev.koede.perigee.HomeActivity}
+W/InputManager-JNI(  555): Input channel object 'da00d08 dev.koede.perigee/dev.koede.perigee.HomeActivity (client)' was disposed without first being removed with the input manager!
+V/ActivityManager(  555): Got obituary of 5390:dev.koede.perigee
+I/ImeTracker(  555): dev.koede.perigee:f24d863d: onRequestHide at ORIGIN_SERVER reason HIDE_REMOVE_CLIENT fromUser false
+I/ImeTracker(  555): dev.koede.perigee:f24d863d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/ActivityManager(  555): Start proc 5476:dev.koede.perigee/u0a209 for top-activity {dev.koede.perigee/dev.koede.perigee.HomeActivity}
+W/ziparchive( 5476): Unable to open '/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.dm': No such file or directory
+W/ziparchive( 5476): Unable to open '/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.dm': No such file or directory
+D/nativeloader( 5476): Configuring clns-7 for other apk /data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/dev.koede.perigee
+V/NotificationManagerService$NotificationListeners(  555): 0 notification listener service connected: ComponentInfo{dev.koede.perigee/dev.koede.perigee.NotifService}
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6f213ac com.android.cts.priv.ctsshim/10184} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a18f875 com.android.internal.display.cutout.emulation.corner/10001} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{7d3a00a com.android.internal.display.cutout.emulation.double/10081} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{19a607b com.google.android.onetimeinitializer/10128} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{242be98 com.google.android.ext.shared/10117} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e0da6f1 com.android.virtualmachine.res/10194} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{413b2d6 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{4648957 com.android.carrierconfig.auto_generated_rro_vendor__/10087} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f12c44 com.google.android.server.deviceconfig.resources/10202} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2c4c12d com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6702662 com.android.systemui.emulation.pixel_4_xl/10065} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b3e63f3 com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cf6c8b0 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e594329 com.android.simappdialog.auto_generated_rro_product__/10010} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{92e46ae com.android.htmlviewer/10116} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d72ec12 com.google.android.health.connect.backuprestore/10187} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5c82fe3 com.android.systemui.auto_generated_rro_product__/10041} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{165bde0 com.google.android.soundpicker/10163} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{36c4899 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{28fb75e com.google.android.configupdater/10135} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1c3e73f com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a98d80c com.android.internal.emulation.pixel_6_pro/10064} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a2fd555 com.android.internal.emulation.pixel_7_pro/10071} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e1beb6a com.android.internal.emulation.pixel_8_pro/10050} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{199b85b com.android.internal.emulation.pixel_9_pro/10012} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{60168f8 com.android.internal.emulation.pixel_3a/10024} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{46571d1 com.android.internal.emulation.pixel_4a/10042} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{855436 com.android.internal.emulation.pixel_6a/10077} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{317f37 com.android.internal.emulation.pixel_7a/10074} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5601ca4 com.android.internal.emulation.pixel_8a/10007} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d7e5a0d com.google.android.overlay.googlewebview/10047} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{14a7dc2 com.google.android.hotspot2.osulogin/10204} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{514d7d3 com.android.simappdialog/10120} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3d45f10 com.android.internal.display.cutout.emulation.hole/10053} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cc38a09 com.android.internal.display.cutout.emulation.tall/10005} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f46b40e com.android.internal.systemui.navbar.threebutton/10061} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ccb1e2f com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d085c3c com.android.systemui.auto_generated_rro_vendor__/10088} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b11bdc5 com.android.internal.systemui.navbar.twobutton/10003} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{667be33 com.google.android.as/10137} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{af56e4b com.android.compos.payload/10196} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b1d0028 com.android.systemui.emulation.pixel_3/10029} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8557141 com.android.systemui.emulation.pixel_4/10031} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e2936e6 com.android.systemui.emulation.pixel_5/10068} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{22aa427 com.android.systemui.emulation.pixel_6/10039} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{755f6d4 com.android.systemui.emulation.pixel_7/10032} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cc6e07d com.android.systemui.emulation.pixel_8/10052} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6c1db72 com.android.systemui.emulation.pixel_9/10034} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d935bc3 com.android.printspooler/10127} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{985ac40 com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1e60779 com.android.dreams.basic/10114} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5ce3cbe com.google.android.networkstack.tethering.emulator/10049} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{845f11f com.android.providers.settings.auto_generated_rro_product__/10079} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2394c6c com.google.android.as.oss/10131} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f36a235 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{9ad66ca com.android.internal.emulation.pixel_9_pro_fold/10058} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e62803b com.android.internal.emulation.pixel_3/10018} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ba4c358 com.android.internal.emulation.pixel_4/10055} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6bc2cb1 com.android.internal.emulation.pixel_5/10060} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5a32596 com.android.internal.emulation.pixel_6/10037} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3eee517 com.android.internal.emulation.pixel_7/10015} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d4ebd04 com.android.internal.emulation.pixel_8/10030} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d35e2ed com.android.internal.emulation.pixel_9/10073} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b640522 com.google.android.captiveportallogin/10119} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d72bbb3 android.auto_generated_characteristics_rro/10056} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e7ca570 com.google.android.appsearch.apk/10192} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a1ac0e9 com.android.musicfx/10094} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{161516e com.google.android.markup/10150} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{653600f com.google.android.webview/10151} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{73ce93c com.google.android.rkpdapp/10193} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{35ea89c com.android.server.telecom.auto_generated_rro_product__/10038} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b5582a5 com.android.phone.auto_generated_characteristics_rro/10016} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1d5167a com.google.android.overlay.googleconfig/10083} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{efee2b com.android.bips.auto_generated_rro_product__/10045} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{fbb288 com.google.android.apps.customization.pixel/10149} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8c0a421 com.google.android.tag/10099} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e8e2046 com.google.android.overlay.permissioncontroller/10059} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{243a4ee com.google.android.partnersetup/10134} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c7d4207 com.google.android.apps.wallpaper.nexus/10161} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3dd6f34 com.android.theme.font.notoserifsource/10044} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{362615d com.google.android.safetycenter.resources/10197} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{57bfad2 com.android.internal.display.cutout.emulation.waterfall/10025} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ca1f7a3 com.android.internal.systemui.navbar.transparent/10066} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{57c4aa0 com.google.android.connectivity.resources/10189} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c68b659 com.android.providers.contacts.auto_generated_rro_product__/10008} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1faf21e com.google.android.feedback/10173} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ed26aff com.google.android.printservice.recommendation/10121} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c6b70cc com.android.systemui.emulation.pixel_3a_xl/10082} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{fe55f15 com.android.systemui.emulation.pixel_6_pro/10040} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6e0122a com.android.systemui.emulation.pixel_7_pro/10070} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{96cb81b com.android.systemui.emulation.pixel_8_pro/10075} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{344cdb8 com.android.systemui.emulation.pixel_9_pro/10022} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f49d791 com.android.carrierconfig.auto_generated_rro_product__/10006} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d4526f6 com.android.devicediagnostics.auto_generated_rro_product__/10062} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{94baf7 com.android.providers.partnerbookmarks/10113} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2550d64 com.android.wallpaper.livepicker/10097} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{7a35bcd com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{414bc82 com.android.phone.auto_generated_rro_vendor__/10090} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cd00f93 com.android.imsserviceentitlement/10138} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8079bd0 com.android.internal.emulation.pixel_9_pro_xl/10011} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{7279d07 com.google.android.healthconnect.controller/10186} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c561ece com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f6211ef com.android.internal.emulation.pixel_3_xl/10080} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c12a4fc com.android.internal.emulation.pixel_4_xl/10036} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{91d3785 com.android.internal.emulation.pixel_fold/10013} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e3959da com.android.bookmarkprovider/10111} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{67de0b com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{96314e8 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10046} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2fec701 com.android.systemui.emulation.pixel_3a/10076} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2e339a6 com.android.systemui.emulation.pixel_4a/10048} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2b44fe7 com.android.systemui.emulation.pixel_6a/10078} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ac89794 com.android.systemui.emulation.pixel_7a/10084} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{60fd23d com.android.systemui.emulation.pixel_8a/10069} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ef94a32 com.google.android.uwb.resources/10201} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c3ff533 com.android.cts.ctsshim/10185} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{96c0383 com.google.android.wifi.resources/10203} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6619900 com.google.android.wifi.dialog/10205} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a2c5539 com.android.wallpaper/10176} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{9edd77e com.google.android.apps.wallpaper/10177} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b6154df com.google.android.odad/10132} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3c7452c com.android.settings.auto_generated_rro_product__/10072} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ef40bf5 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e0bed8a com.android.companiondevicemanager.auto_generated_characteristics_rro/10054} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{305ffb com.android.internal.systemui.navbar.gestural/10023} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8f98818 com.android.bluetoothmidiservice/10115} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{4467271 com.android.storagemanager.auto_generated_rro_product__/10035} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d435856 com.android.phone.auto_generated_rro_product__/10009} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{31b00d7 com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a0b0dc4 android.auto_generated_rro_product__/10002} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e7ec4ad android.auto_generated_rro_vendor__/10089} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6f213ac com.android.cts.priv.ctsshim/10184} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a18f875 com.android.internal.display.cutout.emulation.corner/10001} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{7d3a00a com.android.internal.display.cutout.emulation.double/10081} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{19a607b com.google.android.onetimeinitializer/10128} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{242be98 com.google.android.ext.shared/10117} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e0da6f1 com.android.virtualmachine.res/10194} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{413b2d6 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{4648957 com.android.carrierconfig.auto_generated_rro_vendor__/10087} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f12c44 com.google.android.server.deviceconfig.resources/10202} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2c4c12d com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6702662 com.android.systemui.emulation.pixel_4_xl/10065} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b3e63f3 com.android.systemui.emulation.pixel_fold/10019} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cf6c8b0 com.android.providers.telephony.auto_generated_characteristics_rro/10017} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e594329 com.android.simappdialog.auto_generated_rro_product__/10010} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{92e46ae com.android.htmlviewer/10116} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d72ec12 com.google.android.health.connect.backuprestore/10187} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5c82fe3 com.android.systemui.auto_generated_rro_product__/10041} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{165bde0 com.google.android.soundpicker/10163} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{36c4899 com.google.android.marvin.talkbackoverlay/10085} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{28fb75e com.google.android.configupdater/10135} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1c3e73f com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a98d80c com.android.internal.emulation.pixel_6_pro/10064} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a2fd555 com.android.internal.emulation.pixel_7_pro/10071} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e1beb6a com.android.internal.emulation.pixel_8_pro/10050} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{199b85b com.android.internal.emulation.pixel_9_pro/10012} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{60168f8 com.android.internal.emulation.pixel_3a/10024} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{46571d1 com.android.internal.emulation.pixel_4a/10042} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{855436 com.android.internal.emulation.pixel_6a/10077} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{317f37 com.android.internal.emulation.pixel_7a/10074} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5601ca4 com.android.internal.emulation.pixel_8a/10007} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d7e5a0d com.google.android.overlay.googlewebview/10047} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{14a7dc2 com.google.android.hotspot2.osulogin/10204} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{514d7d3 com.android.simappdialog/10120} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3d45f10 com.android.internal.display.cutout.emulation.hole/10053} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cc38a09 com.android.internal.display.cutout.emulation.tall/10005} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f46b40e com.android.internal.systemui.navbar.threebutton/10061} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ccb1e2f com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d085c3c com.android.systemui.auto_generated_rro_vendor__/10088} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b11bdc5 com.android.internal.systemui.navbar.twobutton/10003} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{667be33 com.google.android.as/10137} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{af56e4b com.android.compos.payload/10196} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b1d0028 com.android.systemui.emulation.pixel_3/10029} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8557141 com.android.systemui.emulation.pixel_4/10031} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e2936e6 com.android.systemui.emulation.pixel_5/10068} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{22aa427 com.android.systemui.emulation.pixel_6/10039} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{755f6d4 com.android.systemui.emulation.pixel_7/10032} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cc6e07d com.android.systemui.emulation.pixel_8/10052} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6c1db72 com.android.systemui.emulation.pixel_9/10034} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d935bc3 com.android.printspooler/10127} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{985ac40 com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1e60779 com.android.dreams.basic/10114} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5ce3cbe com.google.android.networkstack.tethering.emulator/10049} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{845f11f com.android.providers.settings.auto_generated_rro_product__/10079} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2394c6c com.google.android.as.oss/10131} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f36a235 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{9ad66ca com.android.internal.emulation.pixel_9_pro_fold/10058} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e62803b com.android.internal.emulation.pixel_3/10018} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ba4c358 com.android.internal.emulation.pixel_4/10055} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6bc2cb1 com.android.internal.emulation.pixel_5/10060} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{5a32596 com.android.internal.emulation.pixel_6/10037} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3eee517 com.android.internal.emulation.pixel_7/10015} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d4ebd04 com.android.internal.emulation.pixel_8/10030} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d35e2ed com.android.internal.emulation.pixel_9/10073} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b640522 com.google.android.captiveportallogin/10119} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d72bbb3 android.auto_generated_characteristics_rro/10056} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e7ca570 com.google.android.appsearch.apk/10192} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a1ac0e9 com.android.musicfx/10094} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{161516e com.google.android.markup/10150} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{653600f com.google.android.webview/10151} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{73ce93c com.google.android.rkpdapp/10193} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{35ea89c com.android.server.telecom.auto_generated_rro_product__/10038} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b5582a5 com.android.phone.auto_generated_characteristics_rro/10016} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1d5167a com.google.android.overlay.googleconfig/10083} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{efee2b com.android.bips.auto_generated_rro_product__/10045} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{fbb288 com.google.android.apps.customization.pixel/10149} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8c0a421 com.google.android.tag/10099} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e8e2046 com.google.android.overlay.permissioncontroller/10059} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{243a4ee com.google.android.partnersetup/10134} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c7d4207 com.google.android.apps.wallpaper.nexus/10161} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3dd6f34 com.android.theme.font.notoserifsource/10044} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{362615d com.google.android.safetycenter.resources/10197} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{57bfad2 com.android.internal.display.cutout.emulation.waterfall/10025} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ca1f7a3 com.android.internal.systemui.navbar.transparent/10066} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{57c4aa0 com.google.android.connectivity.resources/10189} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c68b659 com.android.providers.contacts.auto_generated_rro_product__/10008} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1faf21e com.google.android.feedback/10173} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ed26aff com.google.android.printservice.recommendation/10121} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c6b70cc com.android.systemui.emulation.pixel_3a_xl/10082} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{fe55f15 com.android.systemui.emulation.pixel_6_pro/10040} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6e0122a com.android.systemui.emulation.pixel_7_pro/10070} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{96cb81b com.android.systemui.emulation.pixel_8_pro/10075} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{344cdb8 com.android.systemui.emulation.pixel_9_pro/10022} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f49d791 com.android.carrierconfig.auto_generated_rro_product__/10006} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d4526f6 com.android.devicediagnostics.auto_generated_rro_product__/10062} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{94baf7 com.android.providers.partnerbookmarks/10113} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2550d64 com.android.wallpaper.livepicker/10097} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{7a35bcd com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{414bc82 com.android.phone.auto_generated_rro_vendor__/10090} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{cd00f93 com.android.imsserviceentitlement/10138} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8079bd0 com.android.internal.emulation.pixel_9_pro_xl/10011} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{7279d07 com.google.android.healthconnect.controller/10186} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c561ece com.android.internal.emulation.pixel_2_xl/10000} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{f6211ef com.android.internal.emulation.pixel_3_xl/10080} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c12a4fc com.android.internal.emulation.pixel_4_xl/10036} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{91d3785 com.android.internal.emulation.pixel_fold/10013} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e3959da com.android.bookmarkprovider/10111} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{67de0b com.google.android.overlay.pixelconfigcommon/10014} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{96314e8 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10046} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2fec701 com.android.systemui.emulation.pixel_3a/10076} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2e339a6 com.android.systemui.emulation.pixel_4a/10048} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{2b44fe7 com.android.systemui.emulation.pixel_6a/10078} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ac89794 com.android.systemui.emulation.pixel_7a/10084} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{60fd23d com.android.systemui.emulation.pixel_8a/10069} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ef94a32 com.google.android.uwb.resources/10201} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{c3ff533 com.android.cts.ctsshim/10185} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{96c0383 com.google.android.wifi.resources/10203} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{6619900 com.google.android.wifi.dialog/10205} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a2c5539 com.android.wallpaper/10176} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{1a020ea com.android.microdroid.empty_payload/10195} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{9edd77e com.google.android.apps.wallpaper/10177} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{b6154df com.google.android.odad/10132} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{3c7452c com.android.settings.auto_generated_rro_product__/10072} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{ef40bf5 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e0bed8a com.android.companiondevicemanager.auto_generated_characteristics_rro/10054} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{305ffb com.android.internal.systemui.navbar.gestural/10023} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{8f98818 com.android.bluetoothmidiservice/10115} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{4467271 com.android.storagemanager.auto_generated_rro_product__/10035} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{d435856 com.android.phone.auto_generated_rro_product__/10009} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{31b00d7 com.android.systemui.emulation.pixel_9_pro_fold/10026} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{a0b0dc4 android.auto_generated_rro_product__/10002} BLOCKED
+I/AppsFilter(  555): interaction: PackageSetting{6ac722f dev.koede.perigee/10209} -> PackageSetting{e7ec4ad android.auto_generated_rro_vendor__/10089} BLOCKED
+D/CoreBackPreview(  555): Window{591c63d u0 dev.koede.perigee/dev.koede.perigee.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a811783, mPriority=0, mIsAnimationCallback=false}
+W/ActivityTaskManager(  555): Unable to send transaction to client proc dev.koede.perigee: no app thread
+D/WindowManagerShell(  903): onActivityRestartAttempt: ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity}
+I/ActivityTaskManager(  555): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=dev.koede.perigee/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+W/ziparchive(  555): Unable to open '/data/app/~~2dMexU4I-G8tRjtKJqKPjQ==/dev.koede.perigee-NFuX7rdpUGr8gXTfghB9TA==/base.dm': No such file or directory
+I/ActivityTaskManager(  555): Displayed dev.koede.perigee/.HomeActivity for user 0: +1s199ms
+V/WindowManager(  555): Sent Transition (#39) createdAt=12-31 20:34:51.976 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=dev.koede.perigee/.HomeActivity } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{dev.koede.perigee/dev.koede.perigee.HomeActivity} numActivities=0 lastActiveTime=248914 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{8a8011 Task{dde601d #11 type=home I=dev.koede.perigee/.HomeActivity}}} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 39 }
+V/WindowManager(  555):         {WCT{RemoteToken{226e773 Task{5c8ebd3 #12 type=home I=dev.koede.perigee/.HomeActivity}}} m=OPEN f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=12)/@0xc2551c4 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1},
+V/WindowManager(  555):         {WCT{RemoteToken{8a8011 Task{dde601d #11 type=home I=dev.koede.perigee/.HomeActivity}}} m=CLOSE f=SHOW_WALLPAPER leash=Surface(name=Task=11)/@0xbd7e8aa sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0 taskParent=-1}
+W/WindowManager(  555): Exception thrown during dispatchAppVisibility Window{da00d08 u0 dev.koede.perigee/dev.koede.perigee.HomeActivity EXITING}
+I/GoogleInputMethodService( 1315): GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=dev.koede.perigee, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+W/PackageConfigPersister(  555): App-specific configuration not found for packageName: dev.koede.perigee and userId: 0

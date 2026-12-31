@@ -1,0 +1,11 @@
+PASS  is the home app
+PASS  shade lists the message
+PASS  closing the island opens nothing under it
+PASS  swipe up opens search
+PASS  two icons make a folder
+PASS  sorting is offered
+PASS  widget is on the home screen
+PASS  a smaller grid keeps everything on a page
+PASS  swiping turns the page
+PASS  layout survives a restart
+PASS  no crashes
