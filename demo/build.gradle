@@ -1,0 +1,9 @@
+plugins { id 'com.android.application' }
+// Only for the emulator test: plays silent "music", rings, counts down and downloads nothing.
+android {
+    namespace 'dev.koede.demo'
+    compileSdk 36
+    defaultConfig { applicationId 'dev.koede.demo'; minSdk 29; targetSdk 34; versionCode 1; versionName '1' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { abortOnError false }
+}

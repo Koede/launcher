@@ -1,0 +1,32 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'dev.koede.perigee'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'dev.koede.perigee'
+        minSdk 29
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+    // Releases are signed with one fixed key, kept outside the repo, so a new build installs over an old one.
+    // Without it (KEYSTORE_FILE unset) the release falls back to your own debug key.
+    signingConfigs {
+        if (System.getenv('KEYSTORE_FILE')) release {
+            storeFile file(System.getenv('KEYSTORE_FILE'))
+            storePassword System.getenv('KEYSTORE_PASSWORD')
+            keyAlias 'perigee'
+            keyPassword System.getenv('KEYSTORE_PASSWORD')
+        }
+    }
+    buildTypes {
+        release { minifyEnabled false; signingConfig signingConfigs.findByName('release') ?: signingConfigs.debug }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    lint { abortOnError false }
+}

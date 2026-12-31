@@ -1,0 +1,7 @@
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/overlay_description"
+    android:notificationTimeout="1000"
+    android:settingsActivity="dev.koede.perigee.SettingsActivity"
+    android:summary="@string/overlay_summary" />
