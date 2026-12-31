@@ -143,6 +143,9 @@ x = x.replace('</map>', extra + '</map>') if '</map>' in x else f'<?xml version=
 subprocess.run(['adb', 'shell', f"run-as {P} sh -c 'mkdir -p shared_prefs; cat > shared_prefs/perigee.xml'"], input=x, text=True)
 print(sh(f'run-as {P} cat shared_prefs/perigee.xml'))
 sh('input keyevent HOME'); time.sleep(5); shot('tinted-four-rows')
+import json
+lay = json.loads(sh(f'run-as {P} cat files/layout.json')); its = lay['items']
+ok('a smaller grid keeps everything on a page', lay['rows'] == 4 and all(i['p'] < 0 or i['y'] + i['h'] <= 4 for i in its) and max(i['p'] for i in its) > 0)
 swipe(W*5//6, H//2, W//6, H//2); time.sleep(1.6); shot('page-two')
 swipe(W//6, H//2, W*5//6, H//2); time.sleep(1.6); shot('page-one-again')
 # survives being killed

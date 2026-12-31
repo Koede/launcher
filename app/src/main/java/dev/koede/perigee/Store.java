@@ -61,18 +61,22 @@ final class Store {
         try {
             JSONArray a = new JSONArray();
             for (Item i : items) a.put(i.json());
-            return new JSONObject().put("v", 1).put("items", a).toString();
+            return new JSONObject().put("v", 1).put("cols", cols).put("rows", rows).put("items", a).toString();
         } catch (JSONException e) {
             throw new IllegalStateException(e);
         }
     }
 
     void restore(String s) throws JSONException {
-        JSONArray a = new JSONObject(s).getJSONArray("items");
+        JSONObject o = new JSONObject(s);
+        JSONArray a = o.getJSONArray("items");
         List<Item> next = new ArrayList<>();
         for (int i = 0; i < a.length(); i++) next.add(Item.from(a.getJSONObject(i)));
         items.clear();
         items.addAll(next);
+        // the grid this layout was made for; regrid() moves things if the setting has changed since
+        cols = o.optInt("cols", cols);
+        rows = o.optInt("rows", rows);
     }
 
     void save() {
@@ -223,7 +227,7 @@ final class Store {
         setDock(d);
         for (Item i : move) place(i, Math.max(0, i.page));
         dropEmptyPages();
-        save();
+        if (!fresh) save();
     }
 
     private void firstRun(Map<String, AppRepo.App> apps) {
