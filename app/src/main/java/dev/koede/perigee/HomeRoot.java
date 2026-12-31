@@ -95,21 +95,26 @@ final class HomeRoot extends FrameLayout {
         return false;
     }
 
+    private void follow(MotionEvent e) {
+        if (mode == PAGE) { a.workspace.drag(e.getX() - lastX); lastX = e.getX(); }
+        if (mode == PULL) a.shade.drag(e.getY() - y0);
+        if (mode == SEARCH) a.search.drag(y0 - e.getY());
+        if (mode == DRAG) a.drag.move(e.getX(), e.getY());
+    }
+
     @SuppressLint("ClickableViewAccessibility")
     @Override public boolean onTouchEvent(MotionEvent e) {
         int act = e.getActionMasked();
         if (act == MotionEvent.ACTION_DOWN || swallow) return true;
         if (vt != null) vt.addMovement(e);
         if (act == MotionEvent.ACTION_MOVE) {
-            if (mode == NONE && !decide(e)) return true;
-            if (mode == PAGE) { a.workspace.drag(e.getX() - lastX); lastX = e.getX(); }
-            if (mode == PULL) a.shade.drag(e.getY() - y0);
-            if (mode == SEARCH) a.search.drag(y0 - e.getY());
-            if (mode == DRAG) a.drag.move(e.getX(), e.getY());
+            if (mode != NONE || decide(e)) follow(e);
         } else if (act == MotionEvent.ACTION_UP || act == MotionEvent.ACTION_CANCEL) {
-            Ui.log("release " + mode + " act=" + act);
+            // a quick flick can deliver most of its distance with the finger already lifting
+            if (act == MotionEvent.ACTION_UP && (mode != NONE || decide(e))) follow(e);
             vt.computeCurrentVelocity(1000);
             float vx = vt.getXVelocity(), vy = vt.getYVelocity();
+            Ui.log("release " + mode + " v=" + (int) vx + "," + (int) vy);
             if (mode == PAGE) a.workspace.fling(vx);
             if (mode == PULL) a.shade.settle(vy);
             if (mode == SEARCH) a.search.settle(-vy);
