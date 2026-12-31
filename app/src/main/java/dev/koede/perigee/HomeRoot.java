@@ -61,12 +61,12 @@ final class HomeRoot extends FrameLayout {
         if (Math.abs(dx) > Math.abs(dy)) {
             if (scrolls(this, x0, y0, true, dx > 0 ? -1 : 1)) { mode = DEAD; return false; }
             mode = PAGE;
-            lastX = e.getX();
+            lastX = x0 + Math.signum(dx) * slop;
         } else {
             if (scrolls(this, x0, y0, false, dy > 0 ? -1 : 1)) { Ui.log("something scrolls here"); mode = DEAD; return false; }
             mode = dy > 0 ? PULL : SEARCH;
             Ui.log(mode == PULL ? "pull shade" : "pull search");
-            y0 = e.getY();
+            y0 += Math.signum(dy) * slop;
         }
         return true;
     }

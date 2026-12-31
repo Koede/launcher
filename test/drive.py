@@ -147,6 +147,7 @@ import json
 lay = json.loads(sh(f'run-as {P} cat files/layout.json')); its = lay['items']
 ok('a smaller grid keeps everything on a page', lay['rows'] == 4 and all(i['p'] < 0 or i['y'] + i['h'] <= 4 for i in its) and max(i['p'] for i in its) > 0)
 swipe(W*5//6, H//2, W//6, H//2); time.sleep(1.6); shot('page-two')
+ok('swiping turns the page', 'Battery' in dump())
 swipe(W//6, H//2, W*5//6, H//2); time.sleep(1.6); shot('page-one-again')
 # survives being killed
 before = sh(f'run-as {P} cat files/layout.json')
