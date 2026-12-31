@@ -104,7 +104,7 @@ final class Cell extends View {
         RectF q = iconRect();
         Context c = getContext();
         if (item.type == Item.FOLDER || target) {
-            paint.setColor(target ? Ui.alpha(Ui.accent(c), .55f) : Ui.alpha(Ui.panel(c), .5f));
+            paint.setColor(target ? Ui.alpha(Ui.accent(c), .55f) : Ui.alpha(Ui.text(c), .24f));
             k.save();
             k.translate(q.left, q.top);
             k.drawPath(Ui.squircle(icon), paint);

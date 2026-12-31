@@ -95,6 +95,8 @@ final class SearchPanel extends FrameLayout {
 
     boolean open() { return pull.target > 0; }
 
+    void refresh() { if (open()) find(box.getText().toString()); }
+
     private void moved(float p) {
         boolean show = p > .001f;
         if (show && getVisibility() != VISIBLE) { setVisibility(VISIBLE); find(box.getText().toString()); }
@@ -113,12 +115,14 @@ final class SearchPanel extends FrameLayout {
     }
 
     void open(float v) {
+        Ui.log("search open");
         pull.to(1, v, null);
         box.requestFocus();
         a.getSystemService(InputMethodManager.class).showSoftInput(box, 0);
     }
 
     void close() {
+        Ui.log("search close " + android.util.Log.getStackTraceString(new Throwable()));
         a.getSystemService(InputMethodManager.class).hideSoftInputFromWindow(getWindowToken(), 0);
         box.clearFocus();
         pull.to(0, 0, () -> box.setText(""));

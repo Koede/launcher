@@ -10,6 +10,7 @@ import android.appwidget.AppWidgetProviderInfo;
 import android.content.ActivityNotFoundException;
 import android.content.Context;
 import android.content.Intent;
+import android.content.pm.ActivityInfo;
 import android.content.pm.LauncherApps;
 import android.content.pm.ShortcutInfo;
 import android.graphics.Rect;
@@ -66,6 +67,7 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
     private final Map<Integer, AppWidgetHostView> widgetViews = new HashMap<>();
     private int pendingId = -1;
     private AppWidgetProviderInfo pendingInfo;
+    private android.content.res.Configuration shape;
     private String look = "";
     private float blurred = -1;
     private final Runnable appsChanged = this::appsChanged;
@@ -84,6 +86,7 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
         } else {
             w.getDecorView().setSystemUiVisibility(View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION | View.SYSTEM_UI_FLAG_FULLSCREEN | View.SYSTEM_UI_FLAG_IMMERSIVE_STICKY);
         }
+        shape = new android.content.res.Configuration(getResources().getConfiguration());
         repo = AppRepo.get(this);
         store = Store.get(this);
         hub = Hub.get(this);
@@ -194,7 +197,11 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
 
     @Override public void onConfigurationChanged(android.content.res.Configuration c) {
         super.onConfigurationChanged(c);
-        root.post(this::build);
+        int what = c.diff(shape);
+        shape = new android.content.res.Configuration(c);
+        Ui.log("config change " + Integer.toHexString(what));
+        // a keyboard being plugged in is no reason to redraw everything
+        if ((what & (ActivityInfo.CONFIG_SCREEN_SIZE | ActivityInfo.CONFIG_ORIENTATION | ActivityInfo.CONFIG_DENSITY | ActivityInfo.CONFIG_UI_MODE)) != 0) root.post(this::build);
     }
 
     @Override protected void onNewIntent(Intent i) {
@@ -223,6 +230,8 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
         return menu != null || folder != null || picker != null || resize != null || shade.open() || search.open() || island != null && island.state() == IslandView.OPEN;
     }
 
+    boolean islandOpen() { return island != null && island.state() == IslandView.OPEN; }
+
     /** A finger went down. Returns true if it landed on the island. */
     boolean touched(float x, float y) {
         if (island == null) return false;
@@ -237,7 +246,7 @@ public class HomeActivity extends Activity implements IslandView.Host, ShadeView
         if (drag.live()) { root.postDelayed(appsChanged, 800); return; }
         if (store.sync(repo.apps)) store.save();
         rebuild(false);
-        if (search.open()) search.close();
+        search.refresh();
     }
 
     private void hubChanged() {

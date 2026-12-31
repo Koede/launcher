@@ -16,7 +16,7 @@ final class HomeRoot extends FrameLayout {
     private final int slop;
     private int mode;
     private float x0, y0, lastX;
-    private boolean childOwns, onIsland;
+    private boolean childOwns, onIsland, swallow;
     private VelocityTracker vt;
 
     HomeRoot(HomeActivity a) {
@@ -38,7 +38,10 @@ final class HomeRoot extends FrameLayout {
         y0 = e.getY();
         if (vt != null) vt.recycle();
         vt = VelocityTracker.obtain();
+        boolean wasOpen = a.islandOpen();
         onIsland = a.touched(e.getX(), e.getY());
+        // the tap that closes the island should not also open the app under it
+        swallow = wasOpen && !onIsland;
     }
 
     /** True once this touch belongs to the root. */
@@ -61,6 +64,7 @@ final class HomeRoot extends FrameLayout {
         } else {
             if (scrolls(this, x0, y0, false, dy > 0 ? -1 : 1)) { mode = DEAD; return false; }
             mode = dy > 0 ? PULL : SEARCH;
+            Ui.log(mode == PULL ? "pull shade" : "pull search");
             y0 = e.getY();
         }
         return true;
@@ -84,6 +88,7 @@ final class HomeRoot extends FrameLayout {
         int act = e.getActionMasked();
         if (act == MotionEvent.ACTION_DOWN) begin(e);
         if (vt != null) vt.addMovement(e);
+        if (swallow) return true;
         if (act == MotionEvent.ACTION_MOVE) return decide(e);
         if ((act == MotionEvent.ACTION_UP || act == MotionEvent.ACTION_CANCEL) && a.drag.armed()) a.drag.disarm();
         return false;
@@ -92,7 +97,7 @@ final class HomeRoot extends FrameLayout {
     @SuppressLint("ClickableViewAccessibility")
     @Override public boolean onTouchEvent(MotionEvent e) {
         int act = e.getActionMasked();
-        if (act == MotionEvent.ACTION_DOWN) return true;
+        if (act == MotionEvent.ACTION_DOWN || swallow) return true;
         if (vt != null) vt.addMovement(e);
         if (act == MotionEvent.ACTION_MOVE) {
             if (mode == NONE && !decide(e)) return true;

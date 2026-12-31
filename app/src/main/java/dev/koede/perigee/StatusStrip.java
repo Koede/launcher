@@ -45,7 +45,7 @@ final class StatusStrip extends Tiles.Live {
         small.clear();
         Set<String> seen = new HashSet<>();
         for (StatusBarNotification s : Hub.get(c).notifs) {
-            if (small.size() == 4 || !s.isClearable() || !seen.add(s.getPackageName())) continue;
+            if (small.size() == 4 || !s.isClearable() || s.getNotification().extras.containsKey(android.app.Notification.EXTRA_MEDIA_SESSION) || !seen.add(s.getPackageName())) continue;
             try {
                 Icon i = s.getNotification().getSmallIcon();
                 Drawable d = i == null ? null : i.loadDrawable(c);

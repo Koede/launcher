@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">Perigee</string>
-    <string name="settings_name">Perigee settings</string>
+    <string name="settings_name">Perigee</string>
     <string name="overlay_name">Perigee island</string>
     <string name="overlay_summary">Shows the island over other apps</string>
     <string name="overlay_description">Lets Perigee draw the island and its notification shade on top of other apps, and lock the screen when you double-tap the home screen.\n\nIt does not read what is on your screen: the permission to look at window content is turned off in this service.</string>

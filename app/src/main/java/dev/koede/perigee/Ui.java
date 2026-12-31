@@ -123,5 +123,8 @@ final class Ui {
         return p;
     }
 
+    /** Quiet unless `adb shell setprop log.tag.Perigee DEBUG`. */
+    static void log(String s) { if (android.util.Log.isLoggable("Perigee", android.util.Log.DEBUG)) android.util.Log.d("Perigee", s); }
+
     static float clamp(float v, float lo, float hi) { return Math.max(lo, Math.min(hi, v)); }
 }

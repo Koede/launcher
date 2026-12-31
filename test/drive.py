@@ -20,10 +20,10 @@ def dump():
         if '<node' in x: return x
         time.sleep(1)
     return ''
-def find(text, x=None):
+def find(text, x=None, exact=False):
     for m in re.finditer(r'<node [^>]*>', x or dump()):
         s = m.group(0)
-        if re.search(rf'(text|content-desc)="{text}[^"]*"', s):
+        if re.search(rf'(text|content-desc)="{text}{"" if exact else '[^"]*'}"', s):
             b = list(map(int, re.findall(r'\d+', re.search(r'bounds="([^"]+)"', s).group(1))))
             if b[2] > b[0] and b[0] >= 0 and b[0] < W: return (b[0] + b[2]) // 2, (b[1] + b[3]) // 2
 def tap(p): sh(f'input tap {p[0]} {p[1]}')
@@ -42,7 +42,7 @@ for apk in sys.argv[2:]: print(adb('install', '-r', '-g', apk, check=True, timeo
 time.sleep(4)
 W, H = map(int, re.findall(r'(\d+)x(\d+)', sh('wm size'))[-1])
 print('screen', W, H)
-adb('logcat', '-c')
+adb('logcat', '-c'); sh('setprop log.tag.Perigee DEBUG')
 sh(f'cmd package set-home-activity {P}/.HomeActivity')
 sh('input keyevent HOME'); time.sleep(6)
 shot('home-first-run')
@@ -73,6 +73,9 @@ sh('input motionevent DOWN %d %d' % (W//2, H//3))
 for i in range(1, 9): sh('input motionevent MOVE %d %d' % (W//2, H//3 + i * H // 45))
 shot('shade-half-pulled'); sh('input motionevent UP %d %d' % (W//2, H//3)); time.sleep(1.2)
 sh('input keyevent BACK'); time.sleep(1)
+swipe(W//2, 4, W//2, H//2, 260); time.sleep(1.4); shot('pulled-from-top-edge')
+sh('input keyevent BACK'); time.sleep(3)
+ok('closing the island opens nothing under it', P in front())
 say('clear'); time.sleep(1)
 say('call'); time.sleep(1.2); tap(mid); time.sleep(1.2); shot('island-call'); say('clear'); time.sleep(1.2)
 # other apps
@@ -86,6 +89,7 @@ sh('input keyevent HOME'); time.sleep(2.5); shot('back-home')
 swipe(W*5//6, H//2, W//6, H//2); time.sleep(1.4); shot('page-two')
 sh('input keyevent HOME'); time.sleep(1)
 swipe(W//2, H*2//3, W//2, H//4, 220); time.sleep(2); shot('search-empty')
+ok('swipe up opens search', 'Close search' in dump())
 sh("input text 'cal'"); time.sleep(1.2); shot('search-cal')
 for _ in range(3): sh('input keyevent DEL')
 sh("input text 'sqrt(2)*3'"); time.sleep(1.2); shot('search-sum')
@@ -123,7 +127,7 @@ if t:
     t = find('Digital clock') or find('Digital') or find('Analog clock') or find('Search')
     if t:
         tap(t); time.sleep(3); shot('widget-bind')
-        t = find('Create') or find('Allow')
+        t = find('Create', exact=True) or find('CREATE', exact=True)
         if t: tap(t); time.sleep(3)
         shot('widget-added')
 sh('input keyevent HOME'); time.sleep(1.5); sh('input keyevent HOME'); time.sleep(1.5); shot('home-final')

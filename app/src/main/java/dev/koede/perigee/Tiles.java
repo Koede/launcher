@@ -126,15 +126,17 @@ final class Tiles {
             p.setColor(Ui.alpha(Ui.panel(c), .72f));
             k.drawRoundRect(m, m, w - m, h - m, r, r, p);
             float row = (h - 2 * m - pad) / 3, ts = Math.min(Ui.dp(c, 13), row * .4f), bar = Math.max(Ui.dp(c, 3), row * .1f);
+            boolean names = w > Ui.dp(c, 130);
             for (int i = 0; i < 3; i++) {
-                float y = m + pad * .55f + row * i + ts, x = m + pad, e = w - m - pad;
+                float used = ts * 1.55f + bar, y = m + pad / 2 + row * i + (row - used) / 2 + ts, x = m + pad, e = w - m - pad;
                 p.setTextSize(ts);
                 p.setColor(Ui.dim(c));
                 p.setTextAlign(Paint.Align.LEFT);
-                if (w > Ui.dp(c, 130)) k.drawText(name[i], x, y, p);
+                if (names) k.drawText(name[i], x, y, p);
+                String v = names && p.measureText(name[i] + "  " + value[i]) > e - x ? value[i].replace(" free", "") : value[i];
                 p.setColor(Ui.text(c));
-                p.setTextAlign(w > Ui.dp(c, 130) ? Paint.Align.RIGHT : Paint.Align.LEFT);
-                k.drawText(value[i], w > Ui.dp(c, 130) ? e : x, y, p);
+                p.setTextAlign(names ? Paint.Align.RIGHT : Paint.Align.LEFT);
+                k.drawText(v, names ? e : x, y, p);
                 float t = y + ts * .55f;
                 p.setColor(Ui.alpha(Ui.text(c), .16f));
                 k.drawRoundRect(x, t, e, t + bar, bar, bar, p);

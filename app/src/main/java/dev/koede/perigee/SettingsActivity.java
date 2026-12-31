@@ -26,7 +26,7 @@ public class SettingsActivity extends Activity {
         super.onCreate(b);
         scroll = new ScrollView(this);
         scroll.setBackgroundColor(Ui.panel(this));
-        scroll.setClipToPadding(false);
+        scroll.setClipToPadding(true);
         scroll.setOnApplyWindowInsetsListener((v, i) -> {
             if (Build.VERSION.SDK_INT >= 30) {
                 android.graphics.Insets s = i.getInsets(WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout());

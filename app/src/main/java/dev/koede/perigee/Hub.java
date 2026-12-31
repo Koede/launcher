@@ -164,7 +164,7 @@ final class Hub {
             live.add(s.getKey());
             if ((n.flags & Notification.FLAG_GROUP_SUMMARY) != 0 && grouped(raw, s)) continue;
             list.add(s);
-            if (s.isClearable() && importance(s.getKey()) >= NotificationManager.IMPORTANCE_LOW)
+            if (s.isClearable() && !n.extras.containsKey(Notification.EXTRA_MEDIA_SESSION) && importance(s.getKey()) >= NotificationManager.IMPORTANCE_LOW)
                 counts.merge(s.getPackageName(), Math.max(1, n.number), Integer::sum);
         }
         dismissedLives.retainAll(live);

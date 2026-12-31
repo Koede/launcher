@@ -9,12 +9,8 @@ import android.content.IntentFilter;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.graphics.PixelFormat;
-import android.graphics.Rect;
-import android.view.DisplayCutout;
 import android.view.Gravity;
 import android.view.MotionEvent;
-import android.view.View;
-import android.view.WindowInsets;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityEvent;
 import android.widget.FrameLayout;
@@ -30,7 +26,6 @@ public class OverlayService extends AccessibilityService implements IslandView.H
     private ShadeView shade;
     private WindowManager.LayoutParams at;
     private int top;
-    private boolean statusHidden;
 
     static boolean running() { return it != null; }
     static boolean act(int action) { return it != null && it.performGlobalAction(action); }
@@ -145,15 +140,6 @@ public class OverlayService extends AccessibilityService implements IslandView.H
 
     private final class Frame extends FrameLayout {
         Frame(Context c) { super(c); }
-
-        @Override public WindowInsets onApplyWindowInsets(WindowInsets i) {
-            // full-screen apps hide the status bar; get out of their way too
-            if (android.os.Build.VERSION.SDK_INT >= 30) {
-                statusHidden = !i.isVisible(WindowInsets.Type.statusBars());
-                if (island != null) island.setVisibility(statusHidden ? INVISIBLE : VISIBLE);
-            }
-            return i;
-        }
 
         @Override public boolean dispatchTouchEvent(MotionEvent e) {
             if (e.getActionMasked() == MotionEvent.ACTION_OUTSIDE) { if (island != null) island.collapse(); return true; }

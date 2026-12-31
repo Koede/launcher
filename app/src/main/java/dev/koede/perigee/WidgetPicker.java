@@ -26,7 +26,7 @@ final class WidgetPicker extends FrameLayout {
     WidgetPicker(HomeActivity a, int top, int bottom, Picked picked) {
         super(a);
         setClickable(true);
-        setBackgroundColor(Ui.alpha(Ui.panel(a), .97f));
+        setBackgroundColor(Ui.panel(a));
         LinearLayout col = new LinearLayout(a);
         col.setOrientation(LinearLayout.VERTICAL);
         col.setPadding(0, top + dp(18), 0, bottom + dp(24));
