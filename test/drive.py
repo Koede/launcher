@@ -137,10 +137,14 @@ sh('input keyevent HOME'); time.sleep(1.5); sh('input keyevent HOME'); time.slee
 sh('input keyevent BACK'); time.sleep(1); sh(f'run-as {P} cat files/layout.json')
 # settings that redraw home: fewer rows push things to page two, icons in wallpaper colours
 sh('am force-stop ' + P)
-sh(f"""run-as {P} sh -c 'sed -i "s#</map>#<int name=\\"rows\\" value=\\"4\\" /><boolean name=\\"tinted\\" value=\\"true\\" /></map>#; s#<map />#<map><int name=\\"rows\\" value=\\"4\\" /><boolean name=\\"tinted\\" value=\\"true\\" /></map>#" shared_prefs/perigee.xml'""")
+x = sh(f'run-as {P} cat shared_prefs/perigee.xml') if 'perigee.xml' in sh(f'run-as {P} ls shared_prefs') else ''
+extra = '<int name="rows" value="4" /><boolean name="tinted" value="true" />'
+x = x.replace('</map>', extra + '</map>') if '</map>' in x else f'<?xml version="1.0" encoding="utf-8" standalone="yes" ?><map>{extra}</map>'
+subprocess.run(['adb', 'shell', f"run-as {P} sh -c 'mkdir -p shared_prefs; cat > shared_prefs/perigee.xml'"], input=x, text=True)
 print(sh(f'run-as {P} cat shared_prefs/perigee.xml'))
 sh('input keyevent HOME'); time.sleep(5); shot('tinted-four-rows')
-swipe(W*5//6, H//2, W//6, H//2); time.sleep(1.4); shot('page-two')
+swipe(W*5//6, H//2, W//6, H//2); time.sleep(1.6); shot('page-two')
+swipe(W//6, H//2, W*5//6, H//2); time.sleep(1.6); shot('page-one-again')
 # survives being killed
 before = sh(f'run-as {P} cat files/layout.json')
 sh(f'am force-stop {P}'); time.sleep(1); sh('input keyevent HOME'); time.sleep(5)

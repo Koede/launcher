@@ -64,10 +64,12 @@ final class Spring implements Choreographer.FrameCallback {
 
     @Override public void doFrame(long now) {
         if (!running) return;
-        float dt = last == 0 ? 1 / 120f : Math.min((now - last) / 1e9f, 1 / 20f);
+        float dt = last == 0 ? 1 / 120f : Math.min((now - last) / 1e9f, .3f);
         last = now;
-        for (int i = 0; i < 8; i++) {
-            float h = dt / 8;
+        // small fixed steps keep real time even when frames arrive late
+        int steps = Math.max(1, (int) Math.ceil(dt * 480));
+        float h = dt / steps;
+        for (int i = 0; i < steps; i++) {
             velocity += (stiffness * (target - value) - friction * velocity) * h;
             value += velocity * h;
         }

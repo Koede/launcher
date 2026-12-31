@@ -122,7 +122,7 @@ final class SearchPanel extends FrameLayout {
     }
 
     void close() {
-        Ui.log("search close " + android.util.Log.getStackTraceString(new Throwable()));
+        Ui.log("search close");
         a.getSystemService(InputMethodManager.class).hideSoftInputFromWindow(getWindowToken(), 0);
         box.clearFocus();
         pull.to(0, 0, () -> box.setText(""));
